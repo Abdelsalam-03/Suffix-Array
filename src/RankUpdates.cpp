@@ -1,5 +1,3 @@
-// Person #3
-
 #include "suffix_array/RankUpdates.h"
 
 // Person #3
